@@ -1,0 +1,25 @@
+[1mdiff --git a/skills-lock.json b/skills-lock.json[m
+[1mdeleted file mode 100644[m
+[1mindex b2b552b..0000000[m
+[1m--- a/skills-lock.json[m
+[1m+++ /dev/null[m
+[36m@@ -1,19 +0,0 @@[m
+[31m-{[m
+[31m-  "skills": {[m
+[31m-    "web-design-guidelines": {[m
+[31m-      "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",[m
+[31m-      "computedHash": "5994e4cfd86144903d2ba750f862b9e36af15e3297aac983679e347b99f6cb71",[m
+[31m-      "skillPath": "skills/web-design-guidelines/SKILL.md",[m
+[31m-      "source": "vercel-labs/agent-skills",[m
+[31m-      "sourceType": "github"[m
+[31m-    },[m
+[31m-    "writing-for-agents": {[m
+[31m-      "commit": "5da0a4333732cf4228a9a8cdb3559d0032ae96ef",[m
+[31m-      "computedHash": "e79a2476b2417b228922453478d9505a6b9af19f3a412e560728ce62ed3555ca",[m
+[31m-      "skillPath": "skills/productivity/writing-for-agents/SKILL.md",[m
+[31m-      "source": "mattpocock/skills",[m
+[31m-      "sourceType": "github"[m
+[31m-    }[m
+[31m-  },[m
+[31m-  "version": 2[m
+[31m-}[m
